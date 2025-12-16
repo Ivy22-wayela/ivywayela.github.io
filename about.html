@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<title>About Sylvester</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" type="text/css" href="mystyle.css">
+
+<style>
+
+
+/* HERO IMAGE */
+.hero {
+  width: 100%;
+  height: 400px;
+  background: linear-gradient(
+    rgba(15,118,110,0.7),
+    rgba(15,118,110,0.7)
+  ), url("planting.jpeg") center/cover no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+}
+
+/* MAIN CONTENT (3 COLUMNS) */
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  padding: 50px 8%;
+  background: var(--light);
+}
+
+/* CONTENT BOX */
+.box {
+  background: white;
+  padding: 35px;
+  border-radius: 18px;
+  line-height: 1.7;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+.box h2 {
+  margin-bottom: 15px;
+  color: var(--primary);
+  font-size: 22px;
+}
+
+/* FOOTER */
+.footer {
+  background: var(--dark);
+  color: white;
+  padding: 40px 20px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer a {
+  color: var(--accent);
+  text-decoration: none;
+  display: block;
+  margin: 6px 0;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .container {
+    grid-template-columns: 1fr;
+    padding: 30px 6%;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <ul>
+    <li><a class="active" href="file:///C:/Users/ADMIN/Documents/web%20design%20classes/sylvester%20chisika/index.html">HOME</a></li>
+    <li><a href="file:///C:/Users/ADMIN/Documents/web%20design%20classes/sylvester%20chisika/about.html">ABOUT</a></li>
+    <li><a href="file:///C:/Users/ADMIN/Documents/web%20design%20classes/sylvester%20chisika/Services.html">PRODUCTS</a></li>
+    <li><a href="file:///C:/Users/ADMIN/Documents/web%20design%20classes/sylvester%20chisika/Contact.html">CONTACT</a></li>
+  </ul>
+</nav>
+
+<!-- HERO IMAGE -->
+<section class="hero">
+  <h1>About Sylvester Chisika Ngome</h1>
+</section>
+
+<!-- THREE COLUMN SECTION -->
+<section class="container">
+
+  <div class="box">
+    <h2>Who is Sylvester</h2>
+    <p>
+      Sylvester Chisika Ngome is a conservator and writer whose work explores the
+      relationship between people, ecosystems, and technology. Trained in
+      forestry and environmental management, he has worked on forest restoration,
+      community-based conservation, and climate resilience initiatives across
+      Kenya.
+    </p>
+  </div>
+
+  <div class="box">
+    <h2>As a Writer</h2>
+    <p>
+      As an author, Sylvester writes nonfiction and reflective essays examining
+      how technology shapes our understanding of nature and identity. His works
+      include <em>Smart Forests</em>, <em>Echoes of the Machine</em>,
+      <em>The Rise of Digital Nomads</em>, and <em>Digital Afterlife</em>.
+    </p>
+  </div>
+
+  <div class="box">
+    <h2>Work Done</h2>
+    <p>
+      His work bridges conservation practice with ethical inquiry—inviting people
+      to see nature not only as a resource, but as a living system to be
+      respected, understood, and restored.
+    </p>
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+    <div>
+      <h3>ABOUT US</h3>
+      <a href="file:///C:/Users/ADMIN/Documents/web%20design%20classes/sylvester%20chisika/about.html">Who is Sylvester?</a>
+    </div>
+
+    <div>
+      <h3>NEED HELP?</h3>
+      <a href="file:///C:/Users/ADMIN/Documents/web%20design%20classes/sylvester%20chisika/Contact.html">Contact Me</a>
+    </div>
+
+    <div>
+      <h3>LEGAL</h3>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms</a>
+    </div>
+  </div>
+
+  <p style="text-align:center;margin-top:20px;">
+    © 2025 Sylvester Chisika Ngome. All rights reserved.
+  </p>
+</footer>
+
+</body>
+</html>

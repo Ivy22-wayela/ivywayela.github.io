@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Sylvester</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* BRAND COLORS */
+:root {
+  --primary: #0f766e;
+  --accent: #22c55e;
+  --dark: #0f172a;
+  --light: #f1f5f9;
+}
+
+/* NAVBAR */
+.navbar ul {
+  display: flex;
+  justify-content: center;
+  background: var(--primary);
+  list-style: none;
+}
+
+.navbar a {
+  color: white;
+  padding: 16px 22px;
+  text-decoration: none;
+  display: block;
+  font-weight: 600;
+}
+
+.navbar a:hover {
+  background: var(--accent);
+  color: #062e2b;
+}
+
+/* ACTIVE LINK */
+.navbar a.active {
+  background: white;
+  color: var(--primary);
+  border-radius: 4px;
+}
+
+/* MAIN 3 COLUMN LAYOUT */
+.main-layout {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: 25px;
+  padding: 30px;
+  background: var(--light);
+}
+
+/* IMAGE SLIDER */
+.slider {
+  position: relative;
+  width: 100%;
+  height: 280px;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.slider img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.slider img.active {
+  opacity: 1;
+}
+
+/* CONTACT FORM */
+.contact-form {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  border-top: 5px solid var(--primary);
+}
+
+.contact-form h2 {
+  margin-bottom: 15px;
+  color: var(--primary);
+}
+
+.contact-form label {
+  display: block;
+  margin-top: 12px;
+  font-weight: 600;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.contact-form input[type=submit],
+.contact-form input[type=reset] {
+  background: var(--primary);
+  color: white;
+  border: none;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+.contact-form input[type=submit]:hover,
+.contact-form input[type=reset]:hover {
+  background: var(--accent);
+  color: #062e2b;
+}
+
+/* RIGHT COLUMN */
+.right-column {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.right-column h3 {
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+.right-column a {
+  display: block;
+  margin: 6px 0;
+  text-decoration: none;
+  color: var(--primary);
+}
+
+/* FOOTER */
+.footer {
+  background: var(--dark);
+  color: white;
+  padding: 40px 20px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer a {
+  color: var(--accent);
+  text-decoration: none;
+  display: block;
+  margin: 5px 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .main-layout {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar">
+  <ul>
+    <li><a class="active" href="file:///C:/Users/ADMIN/Documents/web%20design%20classes/sylvester%20chisika/index.html">HOME</a></li>
+    <li><a href="file:///C:/Users/ADMIN/Documents/web%20design%20classes/sylvester%20chisika/about.html">ABOUT</a></li>
+    <li><a href="file:///C:/Users/ADMIN/Documents/web%20design%20classes/sylvester%20chisika/Services.html">PRODUCTS</a></li>
+    <li><a href="file:///C:/Users/ADMIN/Documents/web%20design%20classes/sylvester%20chisika/Contact.html">CONTACT</a></li>
+  </ul>
+</nav>
+
+<!-- MAIN CONTENT -->
+<div class="main-layout">
+
+  <!-- LEFT COLUMN: SLIDER -->
+  <div class="slider">
+    <img src="back1.jpg" class="active">
+    <img src="back2.jpg">
+    <img src="back3.jpg">
+  </div>
+
+  <!-- CENTER COLUMN -->
+  <div class="contact-form">
+    <h2>Contact Me</h2>
+
+    <label>Email</label>
+    <input type="email" placeholder="Your Email Address">
+
+    <label>Name</label>
+    <input type="text" placeholder="Enter Your Name">
+
+    <label>Country</label>
+    <select>
+      <option>Kenya</option>
+      <option>Uganda</option>
+      <option>Tanzania</option>
+      <option>Other</option>
+    </select>
+
+    <label>Message</label>
+    <textarea placeholder="Your message"></textarea>
+
+    <input type="submit" value="Submit">
+    <input type="reset" value="Clear Form">
+  </div>
+
+  <!-- RIGHT COLUMN -->
+  <div class="right-column">
+    <h3>Contact Info</h3>
+    <p>Email: sylvesterchizika@gmail.com</p>
+    <p>Phone: +254 724 559 723</p>
+
+    <h3>Quick Links</h3>
+    <a href="file:///C:/Users/ADMIN/Documents/web%20design%20classes/sylvester%20chisika/about.html">About Me</a>
+    <a href="file:///C:/Users/ADMIN/Documents/web%20design%20classes/sylvester%20chisika/Services.html">Services</a>
+    <a href="file:///C:/Users/ADMIN/Documents/web%20design%20classes/sylvester%20chisika/index.html">Portfolio</a>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+    <div>
+      <h3>ABOUT US</h3>
+      <a href="file:///C:/Users/ADMIN/Documents/web%20design%20classes/sylvester%20chisika/about.html">Who is Sylvester?</a>
+    </div>
+
+    <div>
+      <h3>NEED HELP?</h3>
+      <a href="file:///C:/Users/ADMIN/Documents/web%20design%20classes/sylvester%20chisika/Contact.html">Contact Me</a>
+    </div>
+
+    <div>
+      <h3>LEGAL</h3>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms</a>
+    </div>
+  </div>
+
+  <p style="text-align:center;margin-top:20px;">
+    © 2025 Sylvester Chisika Ngome. All rights reserved.
+  </p>
+</footer>
+
+<!-- AUTO SLIDER SCRIPT -->
+<script>
+let slides = document.querySelectorAll(".slider img");
+let index = 0;
+
+setInterval(() => {
+  slides[index].classList.remove("active");
+  index = (index + 1) % slides.length;
+  slides[index].classList.add("active");
+}, 3000);
+</script>
+
+</body>
+</html>

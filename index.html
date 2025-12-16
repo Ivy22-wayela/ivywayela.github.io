@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<title>Home Page</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" type="text/css" href="mystyle.css">
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+:root {
+  --primary: #0f766e;
+  --accent: #22c55e;
+  --dark: #0f172a;
+  --light: #f1f5f9;
+}
+
+/* NAVBAR */
+.navbar ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  background: var(--primary);
+}
+
+.navbar a {
+  color: white;
+  padding: 16px 22px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar a.active {
+  background: white;
+  color: var(--primary);
+  border-radius: 5px;
+}
+
+.navbar a:hover {
+  background: var(--accent);
+  color: #062e2b;
+}
+
+/* HERO SECTION */
+.hero {
+  width: 100%;
+  min-height: 450px;
+  background: linear-gradient(
+    rgba(15,118,110,0.5),
+    rgba(15,118,110,0.5)
+  ), url("background.jpg") center/cover no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.hero-content {
+  max-width: 1100px;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  align-items: center;
+  color: white;
+}
+
+.hero img {
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  border: 5px solid white;
+  justify-self: center;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+}
+
+.hero button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  border: none;
+  background: white;
+  color: var(--primary);
+  font-size: 16px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.hero button:hover {
+  background: var(--accent);
+}
+
+/* MAIN 3 COLUMN SECTION */
+.main-layout {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  padding: 40px;
+  background: var(--light);
+  text-align: center;
+}
+
+.main-layout img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+figcaption {
+  margin-top: 10px;
+  color: gray;
+}
+
+/* FOOTER */
+.footer {
+  background: var(--dark);
+  color: white;
+  padding: 40px 20px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer a {
+  color: var(--accent);
+  text-decoration: none;
+  display: block;
+  margin: 6px 0;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .hero-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .main-layout {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <ul>
+    <li><a class="active" href="file:///C:/Users/ADMIN/Documents/web%20design%20classes/sylvester%20chisika/index.html">HOME</a></li>
+    <li><a href="file:///C:/Users/ADMIN/Documents/web%20design%20classes/sylvester%20chisika/about.html">ABOUT</a></li>
+    <li><a href="file:///C:/Users/ADMIN/Documents/web%20design%20classes/sylvester%20chisika/Services.html">PRODUCTS</a></li>
+    <li><a href="file:///C:/Users/ADMIN/Documents/web%20design%20classes/sylvester%20chisika/Contact.html">CONTACT</a></li>
+  </ul>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="hero-content">
+    <div>
+      <h1>Who is <strong>Sylvester Chisika Ngome</strong>?</h1>
+      <p><i>Forestry Specialist</i> and<br><i>Professional Term Paper Writer</i></p>
+      <button onclick="location.href='about.html'">Explore More</button>
+    </div>
+
+    <img src="sylve1.jpg" alt="Sylvester">
+  </div>
+</section>
+
+<!-- IMAGE GALLERY (3 COLUMNS) -->
+<section>
+  <h1 style="text-align:center;margin:30px 0;">Image Gallery</h1>
+
+  <div class="main-layout">
+    <figure>
+      <img src="forest.jpg" alt="Forest">
+      <figcaption><i>Waterfall in a Forest</i></figcaption>
+    </figure>
+
+    <figure>
+      <img src="forest1.jpg" alt="Forest Sample">
+      <figcaption><i>Forest sample 1</i></figcaption>
+    </figure>
+
+    <figure>
+      <img src="planting.jpeg" alt="Planting">
+      <figcaption><i>Planting process</i></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+    <div>
+      <h3>ABOUT US</h3>
+      <a href="file:///C:/Users/ADMIN/Documents/web%20design%20classes/sylvester%20chisika/about.html">Who is Sylvester?</a>
+    </div>
+
+    <div>
+      <h3>NEED HELP?</h3>
+      <a href="file:///C:/Users/ADMIN/Documents/web%20design%20classes/sylvester%20chisika/Contact.html">Contact Me</a>
+    </div>
+
+    <div>
+      <h3>LEGAL</h3>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms</a>
+    </div>
+  </div>
+
+  <p style="text-align:center;margin-top:20px;">
+    © 2025 Sylvester Chisika Ngome. All rights reserved.
+  </p>
+</footer>
+
+
+
+</body>
+</html>
